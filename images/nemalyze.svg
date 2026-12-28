@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="lens" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#161B21"/>
+      <stop offset="75%" stop-color="#101317"/>
+      <stop offset="100%" stop-color="#0A0C0E"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EDE7DC" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#0A0C0E"/>
+  <circle cx="400" cy="250" r="205" fill="url(#lens)"/>
+  <circle cx="400" cy="250" r="205" fill="url(#grid)"/>
+  <circle cx="400" cy="250" r="205" fill="none" stroke="#2E6B72" stroke-width="1.5" stroke-opacity="0.65"/>
+
+  <path d="M 275 215 C 310 175, 355 245, 395 205 C 420 180, 445 195, 462 175" fill="none" stroke="#2E6B72" stroke-width="9" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M 275 215 C 310 175, 355 245, 395 205 C 420 180, 445 195, 462 175" fill="none" stroke="#EDE7DC" stroke-width="2.5" stroke-linecap="round"/>
+
+  <path d="M 340 315 C 375 285, 415 340, 465 305 C 495 285, 515 300, 535 282" fill="none" stroke="#E8913C" stroke-width="8" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M 340 315 C 375 285, 415 340, 465 305 C 495 285, 515 300, 535 282" fill="none" stroke="#E8913C" stroke-width="2.5" stroke-linecap="round"/>
+
+  <g>
+    <rect x="258" y="162" width="220" height="74" rx="3" fill="#2E6B72" fill-opacity="0.10" stroke="#2E6B72" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="258" y="138" width="152" height="22" rx="2" fill="#2E6B72"/>
+    <text x="267" y="153" fill="#EDE7DC" font-family="monospace" font-size="11" font-weight="bold">NEMATOIDE · TF-CNN</text>
+  </g>
+
+  <g>
+    <rect x="325" y="270" width="226" height="68" rx="3" fill="#E8913C" fill-opacity="0.08" stroke="#E8913C" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="325" y="246" width="152" height="22" rx="2" fill="#E8913C"/>
+    <text x="334" y="261" fill="#0A0C0E" font-family="monospace" font-size="11" font-weight="bold">UNESP · TRANSFER</text>
+  </g>
+
+  <line x1="175" y1="250" x2="210" y2="250" stroke="#EDE7DC" stroke-width="1" stroke-opacity="0.35"/>
+  <line x1="590" y1="250" x2="625" y2="250" stroke="#EDE7DC" stroke-width="1" stroke-opacity="0.35"/>
+  <line x1="400" y1="25" x2="400" y2="60" stroke="#EDE7DC" stroke-width="1" stroke-opacity="0.35"/>
+  <line x1="400" y1="440" x2="400" y2="475" stroke="#EDE7DC" stroke-width="1" stroke-opacity="0.35"/>
+</svg>

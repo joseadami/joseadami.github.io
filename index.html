@@ -1,292 +1,501 @@
 <!DOCTYPE html>
-
+<html lang="pt-BR">
 <head>
-	<meta charset="utf-8">
-	<title>Portfólio</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<link rel="stylesheet" href="css/base.css">
-	<link rel="stylesheet" href="css/main.css">
-	<link rel="stylesheet" href="css/vendor.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adami Labs — Consultoria em IA, Automação (n8n) &amp; Engenharia de Dados</title>
+  <meta name="description" content="Adami Labs — Consultoria técnica especializada em Inteligência Artificial, Agentes de IA auditáveis, Automação com n8n em modo fila e Engenharia de Dados em Azure, GCP e Apache Airflow.">
+  <meta name="author" content="José Gabriel Adami — Adami Labs">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body id="top">
-	<header>
-		<div class="row">
+  <!-- Top Reading Progress Line -->
+  <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
 
-			<div class="top-bar">
-				<a class="menu-toggle" href="#"><span>Menu</span></a>
+  <!-- Fixed Editorial Top Navigation -->
+  <header class="top-nav">
+    <a href="#top" class="brand-wordmark" aria-label="Início">
+      ADAMI LABS<span class="dot-amber">.</span>
+    </a>
 
-				<div class="logo">
-					<a href="index.html" title="Menu">Menu</a>
-				</div>
+    <nav class="nav-links" id="primary-nav" aria-label="Navegação principal">
+      <a href="#solucoes" class="label-caps nav-item">Soluções</a>
+      <a href="#toolkit" class="label-caps nav-item">Stack</a>
+      <a href="#processo" class="label-caps nav-item">Como Atuamos</a>
+      <a href="#fundador" class="label-caps nav-item">Fundador</a>
+      <a href="#contato" class="btn-pill">Solicitar Diagnóstico</a>
+    </nav>
 
-				<nav id="main-nav-wrap">
-					<ul class="main-navigation">
-						<li class="current"><a class="smoothscroll" href="#intro" title="">Home</a></li>
-						<li><a class="smoothscroll" href="#about" title="">Sobre Mim</a></li>
-						<li><a class="smoothscroll" href="#portfolio" title="">Projetos</a></li>
-					</ul>
-				</nav>
-			</div>
-		</div>
-	</header>
+    <button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
 
-	<section id="intro">
+  <main>
+    <!-- 1. SCROLL PORTAL HERO -->
+    <section class="portal-stage" id="portal-section" aria-label="Apresentação Adami Labs">
+      <div class="portal-sticky">
+        <!-- Interactive 60fps Optical & AI Node Network Canvas -->
+        <canvas id="fiber-canvas" class="fiber-canvas" aria-hidden="true"></canvas>
 
-		<div class="intro-overlay"></div>
+        <!-- Back Layer: Architectural Monochrome Photography + Teal/Amber Wash -->
+        <div class="portal-image-container" id="hero-img">
+          <img src="images/bg.jpg" alt="Arquitetura abstrata de engenharia de dados" class="portal-bg-photo">
+          <div class="portal-overlay" id="hero-overlay"></div>
+          <div class="portal-veil"></div>
+        </div>
 
-		<div class="intro-content">
-			<div class="row">
+        <!-- Revealed Inner Executive Plaque (appears as shutters slide open) -->
+        <div class="portal-inner-reveal" id="portal-reveal">
+          <div class="portal-plaque">
+            <span class="label-caps text-amber">Consultoria B2B • IA, Automação &amp; Engenharia de Dados</span>
+            <h1 class="plaque-headline">Agentes de IA seguros, automação em escala e pipelines de dados em produção.</h1>
+            <p class="plaque-sub">Conectamos seus sistemas, ERPs e nuvem (Azure &amp; GCP) com regras determinísticas em código e IA auditável.</p>
+            <div class="plaque-actions">
+              <a href="#contato" class="btn-pill btn-pill-solid">Solicitar Diagnóstico →</a>
+              <a href="#solucoes" class="btn-pill">Ver Soluções &amp; Exemplos ↓</a>
+            </div>
+          </div>
+        </div>
 
-				<div class="col-twelve">
+        <!-- Middle Traveling Accent Dots -->
+        <div id="dot-left" class="portal-dot dot-teal" aria-hidden="true"></div>
+        <div id="dot-right" class="portal-dot dot-amber-bg" aria-hidden="true"></div>
 
-					<h5>Hello, World.</h5>
-					<h1>Eu sou Gabriel Adami</h1>
+        <!-- Front Sliding Shutter Doors -->
+        <div class="portal-panel portal-panel-left" id="panel-l" aria-hidden="true">
+          <div class="shutter-seam-glow"></div>
+        </div>
+        <div class="portal-panel portal-panel-right" id="panel-r" aria-hidden="true"></div>
 
-					<p class="intro-position">
-						<span>Estudante em Ciência de Dados </span>
-					</p>
+        <!-- Split Brutalist Wordmark Across the Seam -->
+        <div class="portal-wordmark display" id="wordmark" aria-hidden="true">
+          <span class="wordmark-half" id="word-l">ADAMI&nbsp;</span>
+          <span class="wordmark-half" id="word-r">LABS</span>
+        </div>
 
-					<a class="button stroke smoothscroll" href="#about" title="">Mais Sobre Mim</a>
+        <!-- 4 Corner Metadata Pins -->
+        <div class="pin pin-tl label-caps text-secondary">ADAMI LABS • CONSULTORIA</div>
+        <div class="pin pin-tr label-caps text-secondary">IA • AUTOMAÇÃO • DADOS</div>
+        <div class="pin pin-bl label-caps" id="scroll-cue">
+          <span class="pin-line pin-line-animated"></span>
+          <span>Role para abrir</span>
+        </div>
+        <div class="pin pin-br label-caps">N8N • PYTHON • AZURE &amp; GCP</div>
+      </div>
+    </section>
 
-				</div>
+    <!-- KINETIC INFINITE MARQUEE STRIP -->
+    <div class="marquee-strip" aria-label="Competências da consultoria">
+      <div class="marquee-track">
+        <span>AGENTES DE IA AUDITÁVEIS</span><i class="m-dot"></i>
+        <span>N8N QUEUE MODE</span><i class="m-dot"></i>
+        <span>ENGENHARIA DE DADOS</span><i class="m-dot"></i>
+        <span>APACHE AIRFLOW</span><i class="m-dot"></i>
+        <span>MICROSOFT AZURE</span><i class="m-dot"></i>
+        <span>GOOGLE CLOUD (GCP)</span><i class="m-dot"></i>
+        <span>INTEGRAÇÃO DE ERPs &amp; APIs</span><i class="m-dot"></i>
+        <span>PYTHON &amp; STREAMLIT</span><i class="m-dot"></i>
+        <span>SEGURANÇA &amp; ENTRA ID</span><i class="m-dot"></i>
+        <span>DOCKER &amp; LINUX</span><i class="m-dot"></i>
+        <span>POSTGRESQL &amp; REDIS</span><i class="m-dot"></i>
+        <span>ANALYTICS &amp; BI</span><i class="m-dot"></i>
+        <!-- Seamless Loop -->
+        <span>AGENTES DE IA AUDITÁVEIS</span><i class="m-dot"></i>
+        <span>N8N QUEUE MODE</span><i class="m-dot"></i>
+        <span>ENGENHARIA DE DADOS</span><i class="m-dot"></i>
+        <span>APACHE AIRFLOW</span><i class="m-dot"></i>
+        <span>MICROSOFT AZURE</span><i class="m-dot"></i>
+        <span>GOOGLE CLOUD (GCP)</span><i class="m-dot"></i>
+        <span>INTEGRAÇÃO DE ERPs &amp; APIs</span><i class="m-dot"></i>
+        <span>PYTHON &amp; STREAMLIT</span><i class="m-dot"></i>
+        <span>SEGURANÇA &amp; ENTRA ID</span><i class="m-dot"></i>
+        <span>DOCKER &amp; LINUX</span><i class="m-dot"></i>
+        <span>POSTGRESQL &amp; REDIS</span><i class="m-dot"></i>
+        <span>ANALYTICS &amp; BI</span><i class="m-dot"></i>
+      </div>
+    </div>
 
-			</div>
-		</div>
+    <!-- 2. STATEMENT FOLD ("01" Outline + Consultancy Engineering Thesis) -->
+    <section id="principio" class="statement-section">
+      <div class="section-wrap statement-grid">
+        <div class="statement-copy reveal">
+          <div class="label-caps text-amber mb-label">Nossa Filosofia de Engenharia</div>
+          <h2 class="statement-heading display">
+            A regra de negócio fica em <span class="italic-serif">código</span> e a <span class="text-amber">IA só narra</span> o resultado: automações previsíveis, auditáveis e seguras.
+          </h2>
+          <p class="statement-sub">
+            Projetos de IA sem engenharia viram protótipos frágeis. Na <strong>Adami Labs</strong>, construímos do levantamento com a operação até o deploy em produção: pipelines confiáveis em <strong>Python, Apache Airflow, Azure e GCP</strong>, automações em <strong>n8n self-hosted</strong>, blindagem contra <em>prompt injection</em>, controle de acesso corporativo e painéis de resultado.
+          </p>
+        </div>
 
-		<ul class="intro-social">
-			<li><a href="https://www.linkedin.com/in/joseadami/"><i class="fa fa-linkedin"></i></a></li>
-		</ul>
+        <div class="statement-visual reveal">
+          <div class="outline-num display" aria-hidden="true">01</div>
+          <div class="portrait-orb scroll-drift">
+            <img src="images/profile-linkedin.jpg" alt="José Gabriel Adami — Fundador da Adami Labs">
+          </div>
+          <div class="orb-caption label-caps text-secondary">Liderança Técnica • Atendimento Brasil</div>
+        </div>
+      </div>
+    </section>
 
-	</section>
-	<section id="about">
+    <!-- 3. SOLUÇÕES & EXEMPLOS PRÁTICOS -->
+    <section id="solucoes" class="production-section">
+      <div class="section-wrap">
+        <div class="prod-header reveal">
+          <div>
+            <div class="label-caps text-amber mb-label">Soluções &amp; Exemplos Práticos</div>
+            <h2 class="display section-h2">O que construímos<span class="dot-amber">.</span></h2>
+          </div>
+          <p class="prod-lead">
+            Exemplos reais de arquiteturas e automações que desenhamos e colocamos em produção para reduzir trabalho manual, acelerar atendimento e organizar dados corporativos.
+          </p>
+        </div>
 
-		<div class="row section-intro">
-			<div class="col-twelve">
+        <!-- Reference Architecture Showcase -->
+        <article class="flagship-case reveal">
+          <div class="flagship-top">
+            <div class="flagship-title-block">
+              <span class="label-caps text-amber">ARQUITETURA DE REFERÊNCIA • END-TO-END</span>
+              <h3 class="display flagship-title">Conectamos seus sistemas, seus dados e Agentes de IA com governança real</h3>
+              <p class="flagship-desc">
+                Em vez de ferramentas desconectadas, estruturamos um fluxo único: os dados são coletados dos seus ERPs, CRMs e bancos operacionais, processados por regras determinísticas em código e entregues ao seu time via IA auditável, automações e dashboards executivos.
+              </p>
+            </div>
 
-				<h5>Sobre Mim</h5>
-				<h1>Um pouco sobre mim.</h1>
+            <!-- Live Animated Architectural Schematic -->
+            <div class="telemetry-diagram" aria-label="Arquitetura de referência Adami Labs">
+              <div class="diag-live-bar">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span class="label-caps text-amber">FLUXO DE ARQUITETURA EM PRODUÇÃO</span>
+              </div>
+              <div class="diag-tier">
+                <span class="label-caps text-muted">01 • FONTES &amp; SISTEMAS DA EMPRESA</span>
+                <div class="diag-pills">
+                  <span>ERPs &amp; CRMs</span>
+                  <span>Omnichannel</span>
+                  <span>APIs &amp; Protocolos</span>
+                  <span>Bancos SQL / NoSQL</span>
+                </div>
+              </div>
+              <div class="diag-beam" aria-hidden="true"><span class="beam-packet"></span></div>
+              <div class="diag-tier diag-tier-amber">
+                <span class="label-caps text-amber">02 • MOTOR EM CÓDIGO + IA GOVERNADA</span>
+                <div class="diag-pills">
+                  <span>Python &amp; Apache Airflow</span>
+                  <span>n8n Queue Mode</span>
+                  <span>Agentes IA (Hardened)</span>
+                  <span>Microsoft Entra ID</span>
+                </div>
+              </div>
+              <div class="diag-beam diag-beam-teal" aria-hidden="true"><span class="beam-packet" style="animation-delay: 0.7s;"></span></div>
+              <div class="diag-tier diag-tier-teal">
+                <span class="label-caps text-teal">03 • RESULTADO PARA O NEGÓCIO</span>
+                <div class="diag-pills">
+                  <span>Atendimento Assistido</span>
+                  <span>Cloud Azure &amp; GCP</span>
+                  <span>Analytics &amp; Decisão</span>
+                </div>
+              </div>
+            </div>
+          </div>
 
-				<div class="intro-info">
+          <!-- 4 Concrete Solutions & Use-Case Examples (3D Tilt Cards) -->
+          <div class="platform-modules">
+            <div class="platform-mod tilt-card">
+              <span class="label-caps text-amber">EXEMPLO 01 • ATENDIMENTO &amp; SUPORTE</span>
+              <h4 class="display">Copiloto de Diagnóstico &amp; Triagem Automática</h4>
+              <p><strong>O problema:</strong> atendentes perdem minutos consultando várias telas para entender o caso do cliente.<br><strong>A solução:</strong> na abertura do chamado omnichannel, fluxos em n8n e Python consultam ERP, APIs técnicas e histórico financeiro; o agente de IA entrega um resumo objetivo e a ação recomendada em segundos.</p>
+              <span class="mod-stack label-caps text-muted">N8N • PYTHON • OMNICHANNEL • HARDENING IA • ENTRA ID</span>
+            </div>
 
-					<img src="images/minhafoto2.jpeg" alt="Profile Picture">
+            <div class="platform-mod tilt-card">
+              <span class="label-caps text-teal">EXEMPLO 02 • AUTOMAÇÃO EM ESCALA</span>
+              <h4 class="display">Cluster n8n Self-Hosted &amp; Análise de Sentimento</h4>
+              <p><strong>O problema:</strong> automações frágeis que travam sob volume ou geram custos altos por execução em SaaS.<br><strong>A solução:</strong> infraestrutura própria em modo fila (workers, runners, PostgreSQL e Redis em Docker/Linux) rodando classificação de tickets, integrações contínuas e análise de sentimento com IA sobre conversas reais.</p>
+              <span class="mod-stack label-caps text-muted">N8N QUEUE MODE • POSTGRES • REDIS • DOCKER • LINUX</span>
+            </div>
 
-					<p class="lead">
-						Sempre amei a área de inovação e tecnologia desde os 13 anos, por ser um setor que está em constante crescimento,
-						 acho importante nunca parar de estudar e treinar novidades. 🚀
-					<p> • Recém formado em Big Data na Agricultura na Fatec Pompeia – Shunji Nishimura 🎓👨🏻‍🎓
-					<br />• Atualmente fazendo o curso de engenheiro de dados no Data Science Academy 💻
-					</p>
-				</p>
-				</div>
+            <div class="platform-mod tilt-card">
+              <span class="label-caps text-amber">EXEMPLO 03 • ENGENHARIA DE DADOS &amp; CLOUD</span>
+              <h4 class="display">Pipelines Multi-Cloud, Data Lake &amp; Warehouse</h4>
+              <p><strong>O problema:</strong> dados espalhados em ERPs, bancos e planilhas que travam relatórios e geram divergência.<br><strong>A solução:</strong> orquestração de pipelines ETL/ELT monitorados com Apache Airflow e Python em Microsoft Azure e Google Cloud (GCP), centralizando a governança e reduzindo custos de consulta.</p>
+              <span class="mod-stack label-caps text-muted">APACHE AIRFLOW • AZURE • GCP • SQL • MONGODB</span>
+            </div>
 
-			</div>
-		</div>
+            <div class="platform-mod tilt-card">
+              <span class="label-caps text-teal">EXEMPLO 04 • PRODUTO INTERNO &amp; ANALYTICS</span>
+              <h4 class="display">Apps Analíticos &amp; Dashboards Operacionais</h4>
+              <p><strong>O problema:</strong> lideranças sem visibilidade clara de reincidência, gargalos por unidade ou retorno das automações.<br><strong>A solução:</strong> criação de ferramentas internas em Streamlit e dashboards com filtro cruzado acompanhando reincidência por cliente, falhas por região/ativo e desfecho dos atendimentos.</p>
+              <span class="mod-stack label-caps text-muted">STREAMLIT • POWER BI • METABASE • ANALYTICS CRUZADO</span>
+            </div>
+          </div>
+        </article>
 
-		<div class="row about-content">
+        <!-- Secondary Highlight: Custom Advisory & AI Security -->
+        <article class="secondary-case reveal">
+          <div class="sec-case-left">
+            <span class="label-caps text-teal">DIFERENCIAL • SEGURANÇA &amp; GOVERNANÇA EM IA</span>
+            <h3 class="display sec-case-title">IA pronta para ambiente corporativo — sem vazamento de escopo</h3>
+            <p class="sec-case-desc">
+              Todas as nossas entregas nascem com controle de acesso corporativo (login Microsoft Entra ID com permissões por função), separação entre homologação e produção, auditoria de decisões em código e blindagem ativa dos agentes contra <em>prompt injection</em>.
+            </p>
+          </div>
+          <div class="sec-case-tags">
+            <span class="label-caps">PROMPT HARDENING</span>
+            <span class="label-caps">MICROSOFT ENTRA ID</span>
+            <span class="label-caps">RBAC POR FUNÇÃO</span>
+            <span class="label-caps">HOMOLOGAÇÃO &amp; PROD</span>
+            <span class="label-caps">INFRA PRÓPRIA</span>
+            <span class="label-caps">AUDITÁVEL</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-			<div class="col-six tab-full">
+    <!-- 4. THE TOOLKIT — INTERACTIVE THROWABLE CARD DECK -->
+    <section id="toolkit" class="toolkit-section">
+      <div class="section-wrap toolkit-grid">
+        <div class="toolkit-copy reveal">
+          <div class="label-caps text-teal mb-label">Nossa Stack de Entrega</div>
+          <h2 class="toolkit-title display">The Toolkit<span class="dot-amber">.</span></h2>
+          <p class="toolkit-desc">
+            Tecnologias consolidadas em produção — combinando flexibilidade open-source, escala em nuvem e integração profunda com os sistemas que a sua empresa já utiliza.
+          </p>
+          <p class="label-caps text-muted deck-instruction">
+            Arraste as cartas para os lados (ou use os botões) para explorar nossa stack
+          </p>
+          <div class="toolkit-actions">
+            <button type="button" id="deck-next-btn" class="btn-pill btn-pill-amber">Próxima Carta →</button>
+            <button type="button" id="deck-reset-btn" class="btn-pill">Reembaralhar ↺</button>
+          </div>
+        </div>
 
-				<h3>Perfil</h3>
-				<ul class="info-list">
-					<li>
-						<strong>NOME:</strong>
-						<span>JOSÉ GABRIEL ADAMI</span>
-					</li>
-					<li>
-						<strong>TRABALHO:</strong>
-						<span>CIÊNTISTA DE DADOS PLENO - LIFE SERVIÇOS</span>
-					</li>
-					<li>
-						<strong>SITE:</strong>
-						<span>https://joseadami.github.io/</span>
-					</li>
-					<li>
-						<strong>EMAIL:</strong>
-						<span>jose.adami3405@gmail.com</span>
-					</li>
+        <div class="deck-column reveal">
+          <div class="card-stack" id="deck-container" tabindex="0" aria-label="Baralho interativo da stack da consultoria">
+            <!-- Card 04 (Bottom) -->
+            <article class="card-item" data-index="3" style="--base-tx: 15px; --base-ty: 15px; --base-rot: 3deg; --base-scale: 0.94;">
+              <div class="card-bg-art art-04" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="label-caps text-teal">04 / SEGURANÇA &amp; PRODUTO</span>
+                <span class="label-caps text-muted">DRAG ↔</span>
+              </div>
+              <div class="card-bottom">
+                <h3 class="display card-heading">Apps, BI &amp; Governança</h3>
+                <p class="card-detail">Interfaces operacionais em Streamlit, dashboards executivos em Power BI/Metabase, login Microsoft Entra ID e deploy containerizado em Linux.</p>
+                <div class="card-tags label-caps">STREAMLIT • POWER BI • ENTRA ID • DOCKER • LINUX</div>
+              </div>
+            </article>
 
-				</ul>
+            <!-- Card 03 -->
+            <article class="card-item" data-index="2" style="--base-tx: 10px; --base-ty: 10px; --base-rot: -2deg; --base-scale: 0.96;">
+              <div class="card-bg-art art-03" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="label-caps text-amber">03 / ENGENHARIA &amp; CLOUD</span>
+                <span class="label-caps text-muted">DRAG ↔</span>
+              </div>
+              <div class="card-bottom">
+                <h3 class="display card-heading">Data Pipelines &amp; Cloud</h3>
+                <p class="card-detail">Orquestração de dados escalável com Apache Airflow e Python, arquiteturas de Data Lake/Warehouse em Azure e GCP e bancos SQL/NoSQL.</p>
+                <div class="card-tags label-caps">AIRFLOW • AZURE • GCP • PYTHON • SQL • MONGODB</div>
+              </div>
+            </article>
 
-			</div>
+            <!-- Card 02 -->
+            <article class="card-item" data-index="1" style="--base-tx: 5px; --base-ty: 5px; --base-rot: 1.5deg; --base-scale: 0.98;">
+              <div class="card-bg-art art-02" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="label-caps text-teal">02 / ORQUESTRAÇÃO &amp; APIS</span>
+                <span class="label-caps text-muted">DRAG ↔</span>
+              </div>
+              <div class="card-bottom">
+                <h3 class="display card-heading">Automação n8n em Escala</h3>
+                <p class="card-detail">Clusters n8n self-hosted em modo fila (workers, runners, Postgres e Redis) integrando ERPs, omnichannel, webhooks e APIs REST.</p>
+                <div class="card-tags label-caps">N8N QUEUE MODE • POSTGRES • REDIS • REST APIS</div>
+              </div>
+            </article>
 
-			<div class="col-six tab-full">
+            <!-- Card 01 (Top) -->
+            <article class="card-item" data-index="0" style="--base-tx: 0px; --base-ty: 0px; --base-rot: 0deg; --base-scale: 1;">
+              <div class="card-bg-art art-01" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="label-caps text-amber">01 / INTELIGÊNCIA ARTIFICIAL</span>
+                <span class="label-caps text-muted">DRAG ↔</span>
+              </div>
+              <div class="card-bottom">
+                <h3 class="display card-heading">Agentes de IA &amp; LLMs</h3>
+                <p class="card-detail">Agentes narradores auditáveis sobre regras determinísticas, análise de sentimento, engenharia de prompt e hardening contra prompt injection.</p>
+                <div class="card-tags label-caps">OPENAI / LLMS • AGENTES IA • PROMPT HARDENING</div>
+              </div>
+            </article>
+          </div>
 
-				<h3>Skills</h3>
-				<ul class="skill-bars">
-					<li>
-						<div class="progress percent85"><span>85%</span></div>
-						<strong>SQL</strong>
-					</li>
-					<li>
-						<div class="progress percent80"><span>80%</span></div>
-						<strong>POWER BI</strong>
-					</li>
-					<li>
-						<div class="progress percent70"><span>70%</span></div>
-						<strong>ETL</strong>
-					</li>
-					<li>
-						<div class="progress percent60"><span>60%</span></div>
-						<strong>MACHINE LEARNING</strong>
-					</li>
-					<li>
+          <div class="deck-progress-wrap">
+            <div class="deck-bar">
+              <div class="deck-bar-fill" id="deck-bar-fill"></div>
+            </div>
+            <div class="deck-dots" id="deck-dots" aria-hidden="true">
+              <span class="is-active"></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-						<div class="progress percent65"><span>65%</span></div>
-						<strong>PYTHON</strong>
-					</li>
+    <!-- 5. HOW WE WORK — CLIENT ENGAGEMENT PROCESS (Phase I – Phase IV) -->
+    <section id="processo" class="roster-section">
+      <div class="section-wrap">
+        <div class="roster-top reveal">
+          <div class="label-caps text-secondary">Como Trabalhamos (Do Diagnóstico à Produção)</div>
+          <div class="label-caps text-muted">Clique em cada fase para expandir</div>
+        </div>
 
-				</ul>
+        <div class="roster-list">
+          <div class="roster-row is-open reveal" tabindex="0" role="button" aria-expanded="true">
+            <div class="roster-main">
+              <div class="roster-left">
+                <span class="label-caps text-amber phase-tag">Phase I</span>
+                <h3 class="display roster-heading">DIAGNÓSTICO &amp; PROTOTIPAÇÃO</h3>
+              </div>
+              <div class="display roster-num">01</div>
+            </div>
+            <div class="roster-drawer">
+              <p>Mapeamos os gargalos da operação junto aos gestores, levantamos regras de negócio e validamos mockups de interface e arquitetura antes de escrever a primeira linha de código.</p>
+              <span class="label-caps text-amber">MAPEAMENTO DE PROCESSO • REGRAS DE NEGÓCIO • MOCKUPS</span>
+            </div>
+          </div>
 
-			</div>
+          <div class="roster-row reveal" tabindex="0" role="button" aria-expanded="false">
+            <div class="roster-main">
+              <div class="roster-left">
+                <span class="label-caps text-teal phase-tag">Phase II</span>
+                <h3 class="display roster-heading">INTEGRAÇÃO &amp; MOTOR EM CÓDIGO</h3>
+              </div>
+              <div class="display roster-num">02</div>
+            </div>
+            <div class="roster-drawer">
+              <p>Conectamos ERPs, bancos de dados, APIs e sistemas de atendimento da sua empresa com lógica determinística em Python, Apache Airflow e n8n — garantindo previsibilidade total.</p>
+              <span class="label-caps text-teal">ERPs &amp; APIS • PYTHON • APACHE AIRFLOW • N8N</span>
+            </div>
+          </div>
 
-		</div>
+          <div class="roster-row reveal" tabindex="0" role="button" aria-expanded="false">
+            <div class="roster-main">
+              <div class="roster-left">
+                <span class="label-caps text-secondary phase-tag">Phase III</span>
+                <h3 class="display roster-heading">IA AUDITÁVEL, SSO &amp; SEGURANÇA</h3>
+              </div>
+              <div class="display roster-num">03</div>
+            </div>
+            <div class="roster-drawer">
+              <p>Adicionamos agentes de IA que traduzem dados complexos em linguagem clara para o time, com blindagem contra prompt injection, controle de escopo e login corporativo Microsoft Entra ID.</p>
+              <span class="label-caps text-secondary">AGENTES IA • PROMPT HARDENING • MICROSOFT ENTRA ID</span>
+            </div>
+          </div>
 
-		<div class="row button-section">
-			<div class="col-twelve">
-				<a href="https://drive.google.com/u/0/uc?id=1GWdkDZdUygG5Gww-QNDMYov0R3-mBjB-&export=download"
-				 title="Download CV" class="button button-primary">Download CV</a>
-			</div>
-		</div>
+          <div class="roster-row roster-row-last reveal" tabindex="0" role="button" aria-expanded="false">
+            <div class="roster-main">
+              <div class="roster-left">
+                <span class="label-caps text-amber phase-tag">Phase IV</span>
+                <h3 class="display roster-heading">PRODUÇÃO, ESCALA &amp; ANALYTICS</h3>
+              </div>
+              <div class="display roster-num">04</div>
+            </div>
+            <div class="roster-drawer">
+              <p>Entregamos ambientes de homologação e produção (Azure, GCP, Docker/Linux e n8n em modo fila) acompanhados de dashboards para medir adoção, velocidade e retorno operacional.</p>
+              <span class="label-caps text-amber">AZURE &amp; GCP • QUEUE MODE • DASHBOARDS DE RESULTADO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-	</section>
+    <!-- 6. FOUNDER CREDIBILITY & TRACK RECORD -->
+    <section id="fundador" class="ledger-section">
+      <div class="section-wrap ledger-grid">
+        <div class="ledger-col reveal">
+          <div class="label-caps text-amber mb-label">Quem Lidera os Projetos</div>
+          <h2 class="display section-h2">José Gabriel Adami<span class="dot-amber">.</span></h2>
 
-	<section id="portfolio">
+          <div class="exp-entries">
+            <article class="exp-entry exp-featured">
+              <div class="exp-meta">
+                <span class="label-caps text-amber">FUNDADOR • CIENTISTA DE DADOS E IA</span>
+                <span class="label-caps text-muted">6+ ANOS EM TECNOLOGIA &amp; PRODUÇÃO</span>
+              </div>
+              <h3 class="display exp-role">Engenharia prática testada em operações críticas</h3>
+              <ul class="exp-points">
+                <li><strong>Plataformas de IA em produção:</strong> idealização, arquitetura e sustentação de sistemas de diagnóstico automatizado usados diariamente por equipes de atendimento técnico.</li>
+                <li><strong>Engenharia de Dados &amp; Cloud:</strong> construção de pipelines escaláveis com Python, SQL e Apache Airflow em Microsoft Azure e Google Cloud (GCP).</li>
+                <li><strong>Automação de Alta Vazão:</strong> administração de stacks n8n self-hosted em modo fila (workers, runners, Postgres e Redis) com análise de sentimento via IA.</li>
+                <li><strong>Visão de Operação Real:</strong> experiência que começou na linha de frente de suporte técnico (2018) e migração de sistemas ERP/SAP (2020) — garantindo soluções que realmente funcionam na ponta.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
 
-		<div class="row section-intro">
-			<div class="col-twelve">
-				<h5>Último projeto</h5>
-				<h2>Trabalho de Graduação</h1>
-			</div>
-			<div class="bgrid folio-item">
-				<div class="item-wrap">
-					<img src="images/soja.jpeg" alt="coletadedados">
-					<a href="https://gitlab.com/BDAg/identificador-de-soja"
-						class="overlay">
-						<div class="folio-item-table">
-							<div class="folio-item-cell">
-								<h3 class="folio-title">Análise de Imagens Coletadas por Drones Para Identificação da Soja</h3>
-								<span class="folio-types">
-									Este trabalho teve como objetivo analisar imagens coletadas por RPA para identificação da soja,
-									 utilizando o algoritmo de redes neurais artificiais perceptron de multicamadas (MLP, na sigla em inglês).
-								</span>
-							</div>
-						</div>
-					</a>
-				</div>
-			</div>
-		</div>
+        <aside class="credentials-col reveal">
+          <blockquote class="editorial-quote">
+            <span class="label-caps text-amber">Recomendação Profissional</span>
+            <p class="quote-copy">
+              “José is an extremely competent professional. A Data Scientist with vision ahead of his time, and easy to focus on results. He is a motivated worker who always seeks to achieve his goals... It was a great pleasure to work with a professional as competent as José.”
+            </p>
+            <footer class="label-caps text-secondary">— JONATHAN TSEN (LINKEDIN)</footer>
+          </blockquote>
 
+          <div class="editorial-box">
+            <span class="label-caps text-teal">Palestra &amp; Comunidade</span>
+            <h3 class="display box-title">Fundação Bradesco — Marília, SP</h3>
+            <p class="box-text">Palestrante convidado com o tema <em>“A Importância da Ciência de Dados nos Dias Atuais”</em>.</p>
+          </div>
 
-		<div class="row section-intro">
-			<div class="col-twelve">
+          <div class="editorial-box">
+            <span class="label-caps text-amber">Formação Técnica</span>
+            <h3 class="display box-title">Tecnologia em Big Data</h3>
+            <p class="box-text">FATEC Pompeia — Shunji Nishimura • Especializações em Engenharia de Dados, SQL, Power BI e Programação pela Data Science Academy e Alura.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
 
-				<h5>Projetos</h5>
-				<h2>Alguns projetos que já participei</h1>
-			</div>
-		</div>
+  <!-- 7. MONUMENTAL B2B CLOSE FOOTER -->
+  <footer id="contato" class="close-footer">
+    <div class="section-wrap close-top reveal">
+      <div class="close-copy">
+        <h2 class="display close-heading">Vamos desenhar sua solução<span class="dot-amber">?</span></h2>
+        <p class="label-caps text-secondary close-sub">
+          Conte seu gargalo operacional ou desafio de dados — respondemos com uma proposta clara de arquitetura e próximos passos.
+        </p>
+      </div>
 
-		<div class="row portfolio-content">
+      <div class="close-links">
+        <a href="https://www.linkedin.com/in/joseadami/" target="_blank" rel="noopener noreferrer" class="label-caps close-link link-amber">Falar no LinkedIn ↗</a>
+        <button type="button" id="copy-email-btn" data-email="jose_adami@live.com" class="label-caps close-link link-teal">
+          jose_adami@live.com
+        </button>
+        <a href="https://github.com/joseadami" target="_blank" rel="noopener noreferrer" class="label-caps close-link link-muted">GitHub ↗</a>
+      </div>
+    </div>
 
-			<div class="col-twelve">
-				<div id="folio-wrapper" class="block-1-2 block-mob-full stack">
+    <div class="section-wrap close-meta">
+      <div class="label-caps text-muted">© 2026 Adami Labs • Consultoria em IA, Automação &amp; Engenharia de Dados</div>
+      <div class="label-caps text-muted">Atendimento Remoto em Todo o Brasil • Região de Marília, SP</div>
+    </div>
 
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/pragas.jpg" alt="coletadedados">
-							<a href="https://gitlab.com/BDAg/coleta-de-dados-meteorologicos-para-prevencao-de-pragas/-/tree/master"
-								class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Coleta de dados meteorológicos</h3>
-										<span class="folio-types">
-											Projeto criado para coleta de dados meteorológicos para prevenção de pragas.
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div>
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/comunica.jpg" alt="comunica">
-							<a href="https://gitlab.com/BDAg/comunicacoes-unificadas" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Comunica</h3>
-										<span class="folio-types">
-											Plataforma criada para centralização de informação entre funcionários da
-											mesma empresa.
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div>
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/skillus.jpg" alt="skillus">
-							<a href="https://gitlab.com/BDAg/skill.us" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Skill.us</h3>
-										<span class="folio-types">
-											Neste projeto foi criado uma plataforma para solução de problemas
-											na faculdade fatec - Pompéia-SP.
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div>
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="https://www.sementesoesp.com.br/wp-content/uploads/2019/12/saef_nema.jpg"
-								alt="Beetle">
-							<a href="https://gitlab.com/BDAg/analise-de-nematoides" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Nemalyze</h3>
-										<span class="folio-types">
-											Projeto desenvolvido para detecção de nematoides através de imagens, utilizando Machine Learning e Deep Learning
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div>
+    <div class="giant-watermark display" aria-hidden="true">ADAMI LABS</div>
+  </footer>
 
-				</div>
-
-			</div>
-
-		</div>
-
-	</section>
-	<footer>
-		<div class="row">
-			<div class="col-eight tab-full">
-				<div class="copyright">
-					<span>© Copyright 2022, José Gabriel </span>
-					<ul class="footer-social">
-						<li><a href="https://www.linkedin.com/in/joseadami/"><i class="fa fa-linkedin"></i></a></li>
-					</ul>
-				</div>
-			</div>
-
-			<div id="go-top">
-				<a class="smoothscroll" title="Back to Top" href="#top"><i class="fa fa-long-arrow-up"></i></a>
-			</div>
-
-		</div>
-	</footer>
-	<script src="js/jquery-2.1.3.min.js"></script>
-	<script src="js/plugins.js"></script>
-	<script src="js/main.js"></script>
-
+  <script src="js/app.js"></script>
 </body>
-
 </html>
